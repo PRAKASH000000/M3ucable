@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextView xmlns:android="http://android.com"
+    android:id="@+id/row_text"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@android:drawable/list_selector_background"
+    android:focusable="true"
+    android:focusableInTouchMode="true"
+    android:paddingHorizontal="14dp"
+    android:paddingVertical="12dp"
+    android:singleLine="true"
+    android:ellipsize="end"
+    android:textColor="#FFFFFF"
+    android:textSize="16sp" />
